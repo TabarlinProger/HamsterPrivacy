@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy</title>
+  <style>
+    @font-face {
+      font-family: 'Comic Relief';
+      src: url('assets/fonts/ComicRelief-Regular.ttf') format('truetype');
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Comic Relief';
+      src: url('assets/fonts/ComicRelief-Bold.ttf') format('truetype');
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; }
+    html { background: #f4d69b; color: #51290d; font-family: 'Comic Relief', sans-serif; }
+    body { max-width: 760px; margin: 0 auto; padding: 24px 22px 40px; line-height: 1.55; }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; }
+    h2 { margin: 24px 0 8px; font-size: 20px; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 22px; }
+    a { color: #075f8f; overflow-wrap: anywhere; }
+    .updated { margin-top: 0; opacity: 0.72; }
+    .language-switch { display: flex; gap: 10px; margin-bottom: 24px; }
+    .language-switch button {
+      border: 2px solid #7b3f13;
+      border-radius: 10px;
+      background: #f8e3b2;
+      color: #51290d;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+      padding: 8px 16px;
+    }
+    .language-switch button.active { background: #177239; color: #fff7e2; }
+    .policy-language[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <nav class="language-switch" aria-label="Language">
+    <button type="button" class="active" data-language-button="en">English</button>
+    <button type="button" data-language-button="ru">Русский</button>
+  </nav>
+
+  <section class="policy-language" data-language="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: August 30, 2026</p>
+    <p>This policy applies to “Arrows: Save the Hamsters”, developed by MikoGameStudio.</p>
+
+    <h2>Data we use</h2>
+    <p>The game stores progress, language, sound settings, and tutorial status locally on the device. No account is required.</p>
+    <p>myTarget and MyTracker SDKs are used for advertising and attribution. They may process technical device and app information, IP address, network data, launches and sessions, and interactions with advertisements.</p>
+
+    <h2>Purposes</h2>
+    <ul>
+      <li>displaying ads, including rewarded advertising;</li>
+      <li>measuring advertising effectiveness and install sources;</li>
+      <li>app analytics and fraud prevention.</li>
+    </ul>
+
+    <h2>Data sharing</h2>
+    <p>Technical data may be shared with myTarget and MyTracker to the extent necessary for the purposes listed above. The game does not sell personal data and does not request access to contacts, the camera, location, or files on the device.</p>
+
+    <h2>Storage and deletion</h2>
+    <p>Local progress can be removed by clearing the app data. To ask a privacy question or request data deletion, contact <a href="mailto:MikoGameInfo@yandex.ru">MikoGameInfo@yandex.ru</a>.</p>
+
+    <h2>Third-party documents</h2>
+    <p><a href="https://target.my.com/help/partners/privacy/" target="_blank" rel="noopener">myTarget information</a></p>
+    <p><a href="https://tracker.my.com/en/legal/privacy-policy" target="_blank" rel="noopener">MyTracker Privacy Policy</a></p>
+  </section>
+
+  <section class="policy-language" data-language="ru" lang="ru" hidden>
+    <h1>Политика конфиденциальности</h1>
+    <p class="updated">Последнее обновление: 30 августа 2026 года</p>
+
+    <p>Настоящая политика относится к игре «Стрелки: Спаси хомяков», разработанной MikoGameStudio.</p>
+
+    <h2>Какие данные используются</h2>
+    <p>Игра локально сохраняет на устройстве прогресс, выбранный язык, настройки звука и факт прохождения обучения. Регистрация пользователя не требуется.</p>
+    <p>Для показа рекламы и анализа её эффективности используются сторонние SDK myTarget и MyTracker. Они могут обрабатывать технические данные об устройстве и приложении, IP-адрес, параметры сети, сведения о запусках и сессиях, а также показы, нажатия и другие взаимодействия с рекламой.</p>
+
+    <h2>Цели обработки</h2>
+    <ul>
+      <li>показ рекламы, включая рекламу за игровое вознаграждение;</li>
+      <li>оценка эффективности рекламы и источников установки;</li>
+      <li>аналитика работы приложения и предотвращение мошенничества.</li>
+    </ul>
+
+    <h2>Передача данных</h2>
+    <p>Технические данные могут передаваться сервисам myTarget и MyTracker в объёме, необходимом для перечисленных целей. Игра не продаёт персональные данные пользователей и не запрашивает доступ к контактам, камере, геолокации или файлам устройства.</p>
+
+    <h2>Хранение и удаление</h2>
+    <p>Локальный прогресс можно удалить очисткой данных приложения. Для вопросов о данных или запроса на их удаление напишите на <a href="mailto:MikoGameInfo@yandex.ru">MikoGameInfo@yandex.ru</a>.</p>
+
+    <h2>Сторонние документы</h2>
+    <p><a href="https://target.my.com/help/partners/privacy/" target="_blank" rel="noopener">Информация myTarget</a></p>
+    <p><a href="https://tracker.my.com/en/legal/privacy-policy" target="_blank" rel="noopener">Политика конфиденциальности MyTracker</a></p>
+  </section>
+
+  <script>
+    document.querySelectorAll('[data-language-button]').forEach(function(button) {
+      button.addEventListener('click', function() {
+        var language = button.getAttribute('data-language-button');
+        document.querySelectorAll('[data-language]').forEach(function(section) {
+          section.hidden = section.getAttribute('data-language') !== language;
+        });
+        document.querySelectorAll('[data-language-button]').forEach(function(control) {
+          control.classList.toggle('active', control === button);
+        });
+        document.documentElement.lang = language;
+      });
+    });
+  </script>
+</body>
+</html>
